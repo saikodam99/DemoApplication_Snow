@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="967aa2ad835332103400c070ceaad3a2" label="Demo app" max_length="40" name="x_1910556_demo_a_0_demo_app" type="collection">
+        <element label="Emp_Mail_ID" mandatory="true" max_length="40" name="emp_mail_id" type="string"/>
+        <element label="Date of Joining" max_length="255" name="date_of_joining" type="glide_date"/>
+        <element label="Comments" max_length="100" name="comments" type="string"/>
+        <element label="Emp_Name" max_length="32" name="emp_name" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="3" label="Emp_Role" mandatory="true" max_length="40" name="emp_role" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Developer" sequence="0" value="developer"/>
+                <element inactive_on_update="false" label="BA" sequence="2" value="ba"/>
+                <element inactive_on_update="false" label="Tester" sequence="1" value="tester"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="emp_name"/>
+        </index>
+    </element>
+</database>

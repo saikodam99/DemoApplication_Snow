@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="emp_mail_id" label="Emp_Mail_ID" language="en" table="x_1910556_demo_a_0_demo_app">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>emp_mail_id</element>
+            <help/>
+            <hint/>
+            <label>Emp_Mail_ID</label>
+            <language>en</language>
+            <name>x_1910556_demo_a_0_demo_app</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-26 10:59:32</sys_created_on>
+            <sys_mod_count>5</sys_mod_count>
+            <sys_name>Emp_Mail_ID</sys_name>
+            <sys_package display_value="Demo Appliction" source="x_1910556_demo_a_0">6ae466e1835332103400c070ceaad3a3</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Demo Appliction">6ae466e1835332103400c070ceaad3a3</sys_scope>
+            <sys_update_name>sys_documentation_x_1910556_demo_a_0_demo_app_emp_mail_id_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-26 11:06:46</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

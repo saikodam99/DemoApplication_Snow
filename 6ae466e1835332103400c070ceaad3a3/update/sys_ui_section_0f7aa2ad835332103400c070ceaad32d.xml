@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="0f7aa2ad835332103400c070ceaad32d" sys_domain="global" table="x_1910556_demo_a_0_demo_app" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-26 11:04:02</sys_created_on>
+            <sys_id>d1cf2e29839332103400c070ceaad393</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1910556_demo_a_0_demo_app" sys_domain="global" view="Default view">0f7aa2ad835332103400c070ceaad32d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-26 11:04:02</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>emp_name</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-26 11:04:02</sys_created_on>
+            <sys_id>9dcf2e29839332103400c070ceaad393</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1910556_demo_a_0_demo_app" sys_domain="global" view="Default view">0f7aa2ad835332103400c070ceaad32d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-26 11:04:02</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>emp_mail_id</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-26 11:04:02</sys_created_on>
+            <sys_id>1dcf2e29839332103400c070ceaad3d2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1910556_demo_a_0_demo_app" sys_domain="global" view="Default view">0f7aa2ad835332103400c070ceaad32d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-26 11:04:02</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>emp_role</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-26 11:04:02</sys_created_on>
+            <sys_id>d5cf2e29839332103400c070ceaad3d3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1910556_demo_a_0_demo_app" sys_domain="global" view="Default view">0f7aa2ad835332103400c070ceaad32d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-26 11:04:02</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>comments</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-26 11:04:02</sys_created_on>
+            <sys_id>91cf2e29839332103400c070ceaad3d4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1910556_demo_a_0_demo_app" sys_domain="global" view="Default view">0f7aa2ad835332103400c070ceaad32d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-26 11:04:02</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_1910556_demo_a_0_demo_app</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-26 10:40:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0f7aa2ad835332103400c070ceaad32d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1910556_demo_a_0_demo_app</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Demo Appliction" source="x_1910556_demo_a_0">6ae466e1835332103400c070ceaad3a3</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Demo Appliction">6ae466e1835332103400c070ceaad3a3</sys_scope>
+            <sys_update_name>sys_ui_section_0f7aa2ad835332103400c070ceaad32d</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-26 10:40:57</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>
